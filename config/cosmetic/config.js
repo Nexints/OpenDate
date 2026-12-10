@@ -1,8 +1,8 @@
 module.exports = {
-    appName: "Nexint Dashboard",
+    appName: "OpenDate",
     appVer: "0.0.1",
 
-    consolePrompt: "Dashboard@Lumina > ",
+    consolePrompt: "OpenDate@Lumina > ",
 
     theme: {
         primary: "#39C5BB",
